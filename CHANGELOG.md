@@ -1,6 +1,15 @@
 # Change Log
 Change log for USFMVSCode
 
+## [0.5.1]
+- Diagnostics for invalid markers now report their source as `usfm`
+  instead of `ex`.
+- Linting moved to `eslint:recommended` + `@typescript-eslint/recommended`
+  with zero warnings allowed; `npm test` now lints and builds before testing.
+- Dependency updates: bumped serialize-javascript, fast-uri, cross-spawn,
+  minimatch, @typescript-eslint, mocha, terser-webpack-plugin, js-yaml, and
+  brace-expansion.
+
 ## [0.5.0]
 - Fixed soft word wrap splitting nested character markers such as `\+add`
   across lines (a lone `\` at the end of one line and `+add` starting the next).

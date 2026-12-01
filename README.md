@@ -94,6 +94,10 @@ Dependency updates
 
 Fixed word wrap splitting nested character markers such as `\+add`
 
+### 0.5.1
+
+Invalid-marker diagnostics are now labelled `usfm`; dependency updates
+
 ## Known issues
 
 Currently there is no support for USFM milestones and those milestone markers will be marked incorrectly by the syntax checker
